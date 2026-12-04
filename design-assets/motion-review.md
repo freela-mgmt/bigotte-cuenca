@@ -17,3 +17,7 @@ Reviewed the actual static build in Chromium at 375, 768, 1024 and 1440px, plus 
 Reduced-motion inspection returned zero active animations and the headline group at final opacity 1. Hover transforms are gated by fine-pointer/hover media queries. Scroll image entrances run once and preserve visible fallback content. Only transform/opacity move; no layout properties animate. The 420/500/320ms hero timings are a rare marketing entrance, while interactive feedback stays below 300ms. Mobile layouts have no horizontal overflow.
 
 Screenshots and direct browser observations are retained locally under research/bigotte-cuenca/sources. Visual checks establish observed behavior on emulated viewports, not physical-device or full WCAG certification. Build/export completed for web and docs. Tests, lint, coverage and Storybook remain disabled. Published mobile Lighthouse is recorded separately in the research handoff after deployment.
+
+## Published audit follow-up
+
+The initial published Lighthouse run exposed an unweighted accessible-name mismatch on the header wordmark. The label now includes the visible Bigotté and descriptor text before the return-to-top hint. The final published audit is retained in the research folder; no score is inferred from code alone.

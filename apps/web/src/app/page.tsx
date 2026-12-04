@@ -14,7 +14,7 @@ export default function Page() {
     <a href="#contenido" className="sr-only z-50 bg-card px-6 py-3 focus:not-sr-only focus:fixed focus:left-4 focus:top-4">{c.ui.skip}</a>
     <header className="sticky top-0 z-50 border-b border-border bg-background">
       <div className="shell flex h-header items-center justify-between gap-6">
-        <a href="#inicio" aria-label={c.ui.backTop} className="shrink-0"><span className="block font-display text-brand font-semibold">{c.name}</span><span className="mt-1 block text-[.55rem] font-medium tracking-widest">{c.descriptor}</span></a>
+        <a href="#inicio" aria-label={`${c.name} ${c.descriptor} — ${c.ui.backTop}`} className="shrink-0"><span className="block font-display text-brand font-semibold">{c.name}</span><span className="mt-1 block text-[.55rem] font-medium tracking-widest">{c.descriptor}</span></a>
         <nav aria-label={c.descriptor} className="hidden items-center gap-9 text-sm lg:flex">{c.nav.map(n => <a key={n.href} href={n.href} className="border-b border-transparent py-2 transition-colors duration-hover hover:border-foreground">{n.label}</a>)}</nav>
         <ActionLink href={c.contact.whatsapp} className="hidden text-sm sm:inline-flex">{c.ui.reserve}</ActionLink>
         <a href={`tel:${c.contact.phone}`} className="inline-flex min-h-12 items-center gap-3 text-sm font-medium sm:hidden">{c.contact.phoneDisplay}<Arrow diagonal className="h-4 w-4" /></a>

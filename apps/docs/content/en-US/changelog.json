@@ -1,4 +1,4 @@
 {
   "title": "Changelog",
-  "body": "# Changelog\n\n## Unreleased\n\nImplementation changes are present in the working tree.\n\n## Commit history\n\n- Create Bigotte catalogue preview from Barber Elite reference (e87bb24)\n"
+  "body": "# Changelog\n\n## Unreleased\n\nImplementation changes are present in the working tree.\n\n## Commit history\n\n- Record reusable reference image fingerprint (5d57dd3)\n- Create Bigotte catalogue preview from Barber Elite reference (e87bb24)\n"
 }
