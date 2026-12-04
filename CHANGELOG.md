@@ -6,4 +6,4 @@ Implementation changes are present in the working tree.
 
 ## Commit history
 
-Initial implementation pending first commit.
+- Create Bigotte catalogue preview from Barber Elite reference (e87bb24)

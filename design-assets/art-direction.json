@@ -14,7 +14,8 @@
       "author": "Najmul islam",
       "image_url": "https://cdn.dribbble.com/userupload/45484044/file/c254dae9db20dcaaead4bd6159914f7f.png",
       "inspection_method": "Firecrawl rawHTML and local raster inspection; userUploadsAttributes position 0 confirms main image",
-      "coverage": "Static desktop hero and beginning of about section only; no motion or mobile behavior observed"
+      "coverage": "Static desktop hero and beginning of about section only; no motion or mobile behavior observed",
+      "image_sha256": "6674f947b5cc3b50a060295b38638e7baa74a7b6350e6aa0338c8764b39f87ba"
     }
   ],
   "observed_visuals": {
@@ -84,7 +85,7 @@
     "Colors/fonts/motion match actual UI/UX Pro Max output or documented minimal required exceptions."
   ],
   "library_path": "catalog/art-directions/dribbble-26703773-barber-elite.json",
-  "library_sha256": "d9c776a8018fb10e9684072150adff0da8716f4eb4015c2a46bcd6ba6caf3a8d",
+  "library_sha256": "4dd818533015d3cda5900d3c2f94e0ececd134e42d629d27c53dcaea7b81e953",
   "origin": "created",
   "project_adaptations": [
     "Catalogue barbearia/v2, Agenda sem atrito, matches the split direct-action hero. Add the observed experience/story treatment to the process section. Omit unverified pricing and employee identities."
