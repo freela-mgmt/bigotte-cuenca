@@ -1,0 +1,117 @@
+{
+  "name": "Bigotté",
+  "descriptor": "BARBERSHOP & LOUNGE",
+  "locale": "es-EC",
+  "nav": [
+    { "label": "Servicios", "href": "#servicios" },
+    { "label": "La experiencia", "href": "#experiencia" },
+    { "label": "Visítanos", "href": "#visita" }
+  ],
+  "contact": {
+    "whatsapp": "https://wa.me/593995800977?text=Hola%2C%20Bigott%C3%A9.%20Quiero%20consultar%20disponibilidad%20para%20una%20cita%20en%20R%C3%ADo%20Plaza.",
+    "phone": "+593995800977",
+    "phoneDisplay": "099 580 0977",
+    "maps": "https://www.google.com/maps?cid=3649880357048384624",
+    "instagram": "https://www.instagram.com/bigotte.ec/",
+    "facebook": "https://www.facebook.com/bigotte.ec/",
+    "address": "Río Plaza · Calle Cedros, entre Ordóñez Lazo y Av. 3 de Noviembre",
+    "city": "Cuenca, Ecuador",
+    "latitude": -2.8907694,
+    "longitude": -79.0288244
+  },
+  "ui": {
+    "skip": "Saltar al contenido",
+    "reserve": "Reservar por WhatsApp",
+    "services": "Explorar servicios",
+    "readReviews": "Ver opiniones en Google",
+    "google": "Google Maps",
+    "illustrative": "Fotografía ilustrativa",
+    "backTop": "Volver al inicio",
+    "map": "Cómo llegar",
+    "call": "Llamar",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "preview": "Propuesta de sitio · Vista previa",
+    "credits": "Fotografías ilustrativas de Pexels. Las personas y espacios mostrados no representan al equipo ni al local de Bigotté.",
+    "photoCredit": "Fotos: Alexandre Saraiva Carniato y Antoni Shkraba / Pexels.",
+    "sourceDate": "Google Maps · consultado el 4 de diciembre de 2026",
+    "hourNote": "Horario publicado en Google. Confirma tu visita y las fechas festivas con el equipo.",
+    "copyright": "Bigotté · Cuenca, Ecuador",
+    "footerNote": "Tu próxima cita empieza con una conversación."
+  },
+  "hero": {
+    "eyebrow": "RÍO PLAZA, CUENCA",
+    "line1": "Un corte que",
+    "line2": "va contigo.",
+    "description": "Corte, barba y asesoría de imagen. Con spa y lounge para hacer de tu visita un momento para ti.",
+    "detail": "BARBERÍA · SPA · LOUNGE",
+    "portraitAlt": "Retrato ilustrativo de un barbero con barba y tijeras; fotografía de banco.",
+    "rating": "4,9",
+    "ratingCaption": "218 opiniones en Google",
+    "quotes": [
+      { "text": "Excelente cortes de Alex y buena atención de todos .", "author": "Augusto Jeancarlos Taveras Brito" },
+      { "text": "Excelente lugar! La experiencia Brutal", "author": "Roberto Rosero" }
+    ]
+  },
+  "services": {
+    "eyebrow": "01 / A TU MEDIDA",
+    "title": "Elige cómo quieres verte.",
+    "description": "Un corte, tu barba o un momento de cuidado. Cuéntanos qué buscas y consulta las opciones con el equipo.",
+    "photoAlt": "Detalle ilustrativo de un corte realizado con máquina en una barbería.",
+    "note": "Consulta servicios, tarifas y disponibilidad por WhatsApp.",
+    "items": [
+      { "number": "01", "title": "Corte y barba", "description": "El punto de partida para renovar tu imagen. Consulta el servicio que buscas." },
+      { "number": "02", "title": "Asesoría de imagen", "description": "Un espacio para conversar sobre el estilo que quieres llevar." },
+      { "number": "03", "title": "Spa para caballeros", "description": "Dedica un momento a tu cuidado personal. Conoce las opciones del spa." },
+      { "number": "04", "title": "Lounge", "description": "Juega, comparte y disfruta de bebidas de cortesía durante tu visita." }
+    ]
+  },
+  "experience": {
+    "eyebrow": "02 / LA EXPERIENCIA BIGOTTÉ",
+    "title": "El corte es solo el comienzo.",
+    "description": "Asesoría de imagen, spa y un lounge para bajar el ritmo. En Río Plaza, Bigotté reúne cuidado personal y un espacio para disfrutar tu visita.",
+    "photoAlt": "Retrato ilustrativo de un cliente durante un servicio de barbería.",
+    "highlight": "Un momento para ti.",
+    "bookingTitle": "Tu próxima cita, sin vueltas.",
+    "steps": [
+      { "number": "01", "title": "Cuéntanos qué buscas", "description": "Escríbenos por WhatsApp y consulta por el servicio que te interesa." },
+      { "number": "02", "title": "Consulta un horario", "description": "Pregunta por la disponibilidad y las tarifas con el equipo." },
+      { "number": "03", "title": "Confirma tu visita", "description": "Acuerda tu cita directamente con Bigotté antes de venir." }
+    ]
+  },
+  "proof": {
+    "eyebrow": "03 / LO DICEN EN GOOGLE",
+    "title": "Una buena visita se nota.",
+    "description": "Opiniones públicas de quienes han pasado por Bigotté en Río Plaza. Conoce sus experiencias directamente en Google.",
+    "rating": "4,9",
+    "total": "218",
+    "totalLabel": "opiniones publicadas",
+    "ratingLabel": "de 5 en Google"
+  },
+  "faq": {
+    "eyebrow": "04 / ANTES DE VENIR",
+    "title": "Lo que quieres saber.",
+    "items": [
+      { "question": "¿Cómo reservo mi cita?", "answer": "Escríbenos al WhatsApp 099 580 0977. Consulta el servicio y el horario que te interesa, y confirma la cita directamente con el equipo." },
+      { "question": "¿Dónde está esta ubicación?", "answer": "En Río Plaza, calle Cedros entre Ordóñez Lazo y avenida 3 de Noviembre, Cuenca. El enlace de ubicación te lleva a la ficha de esta sede en Google Maps." },
+      { "question": "¿Qué servicios puedo consultar?", "answer": "Barbería, asesoría de imagen masculina, spa para caballeros y la experiencia del lounge. Pregunta al equipo por las opciones disponibles." },
+      { "question": "¿Dónde consulto precios y disponibilidad?", "answer": "Por WhatsApp. Confirma las tarifas y la disponibilidad con el equipo antes de tu visita." }
+    ]
+  },
+  "visit": {
+    "eyebrow": "05 / NOS VEMOS EN RÍO PLAZA",
+    "title": "Haz espacio para tu próximo corte.",
+    "description": "Escríbenos, consulta tu horario y ven a disfrutar la experiencia Bigotté.",
+    "locationLabel": "ENCUÉNTRANOS",
+    "hoursLabel": "HORARIO PUBLICADO",
+    "hours": [
+      { "day": "Lunes a viernes", "time": "10:00–13:30 / 14:30–20:00" },
+      { "day": "Sábado", "time": "09:00–13:00 / 14:00–18:00" },
+      { "day": "Domingo", "time": "Cerrado" }
+    ]
+  },
+  "seo": {
+    "title": "Bigotté | Barbería & Lounge en Cuenca",
+    "description": "Conoce Bigotté en Río Plaza, Cuenca: barbería, asesoría de imagen, spa para caballeros y lounge. Consulta tu cita por WhatsApp."
+  }
+}

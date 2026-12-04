@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "dribbble-26703773-barber-elite",
+  "name": "Barber Elite — retrato em destaque e prova social lateral",
+  "status": "ready",
+  "created_on": "2026-12-04",
+  "references": [
+    {
+      "type": "url",
+      "original_url": "https://dribbble.com/shots/26703773-Barber-Elite-Premium-Barbershop-Website-Design",
+      "canonical_url": "https://dribbble.com/shots/26703773",
+      "image_path": "catalog/art-directions/references/dribbble-26703773-barber-elite/reference.png",
+      "sha256": "6674f947b5cc3b50a060295b38638e7baa74a7b6350e6aa0338c8764b39f87ba",
+      "author": "Najmul islam",
+      "image_url": "https://cdn.dribbble.com/userupload/45484044/file/c254dae9db20dcaaead4bd6159914f7f.png",
+      "inspection_method": "Firecrawl rawHTML and local raster inspection; userUploadsAttributes position 0 confirms main image",
+      "coverage": "Static desktop hero and beginning of about section only; no motion or mobile behavior observed"
+    }
+  ],
+  "observed_visuals": {
+    "composition": "Wide header, large left-aligned two-line headline and CTA; large photographic portrait occupies central/right hero without a visible frame; three review panels form a descending stack at far right. The next section changes background level and pairs interior photo with story copy.",
+    "observed_colors": "Near-black, white and warm gold; observation only, future palette comes from UI/UX Pro Max.",
+    "observed_typography": "High-contrast serif display title and sans-serif supporting copy; exact font families unverified.",
+    "scope": "Hero and opening of about only. Other section mappings below are proposed adaptations."
+  },
+  "art_direction_prompt": "Create a portrait-led, asymmetric editorial service website. Make the first screen one continuous composition: strong headline and direct CTA on the left, large real licensed portrait on the right/center with no card frame, and compact verified social proof layered alongside the image. Keep navigation calm, generous dark/light tonal hierarchy according to the binding UI/UX tokens, and a clear transition into a photographic story section. Adapt these structural relationships to each section, never copy literal colors, stock people as staff, the sample founding year or fictional reviews. Mobile must reflow into legible text, portrait and a single proof panel.",
+  "global_rules": [
+    "Use the binding UI/UX Pro Max palette, typography and style; observed reference colors/fonts are not fixed tokens.",
+    "Build an asymmetric hierarchy with one dominant real photographic subject per major composition.",
+    "Align large titles and actions to a shared container; generous section spacing and clear next-step affordance.",
+    "Use verified facts and genuine source-attributed proof. Reference people, reviews, logos and dates are not business facts.",
+    "Never substitute missing photography with SVG/CSS/canvas drawings; obtain licensed online media."
+  ],
+  "section_rules": {
+    "hero": [
+      "Observed: left headline/CTA, center-right oversized photographic subject, proof along far-right edge, continuous background with no media card frame.",
+      "Adapt: the proof may use the verified aggregate rating and real shortened reviews with source links; no fictional avatar or invented badges.",
+      "Mobile: title/CTA first, photographic subject below, one compact proof card with no text covering the face."
+    ],
+    "services": [
+      "Proposed adaptation: clear editorial list with numbered offers and supporting licensed photography. Keep facts and CTA close; no random icon tiles."
+    ],
+    "pricing": [
+      "Proposed adaptation: use a clean comparison only with business-published prices; omit if unverified."
+    ],
+    "process": [
+      "Proposed adaptation: explain the real contact path with concise steps and a photographic experience block. No claim of automatic booking confirmation."
+    ],
+    "proof": [
+      "Observed: compact layered proof panels near the hero. Proposed lower section may present a manually controlled review track. Use real source-attributed excerpts."
+    ],
+    "about": [
+      "Observed: large interior photograph paired with a story heading and readable copy; adapt to documented services/experience, not invented years."
+    ],
+    "gallery": [
+      "Proposed adaptation: editorial image sequence only for permitted images; stock is illustrative and never evidence of business work."
+    ],
+    "team": [
+      "No team beyond portrait inferred from reference; show employees only when identity and image rights are confirmed."
+    ],
+    "faq": [
+      "Proposed adaptation: restrained native details; answers from verified practical information."
+    ],
+    "contact": [
+      "Proposed adaptation: direct booking/contact panel, confirmed address and accessible map link; retain one primary action."
+    ]
+  },
+  "default_section_rule": [
+    "Preserve the section purpose, carry asymmetric spacing and photographic hierarchy at an appropriate scale, and follow binding UI/UX tokens. Label unobserved adaptations."
+  ],
+  "media_requirements": [
+    "A high-resolution, licensed barber/grooming portrait or low-key action photograph; illustrative if stock.",
+    "Supporting photographic detail/interior image, licensed and not misrepresented as the business premises.",
+    "No video evidenced or required by this static reference."
+  ],
+  "motion_evidence": {
+    "observed": false,
+    "reason": "Static image only. Any implemented motion is a project proposal guided by UI/UX Pro Max and Emil."
+  },
+  "review_criteria": [
+    "Hero retains left type, dominant right photographic subject and nearby verified proof.",
+    "Mobile avoids face/text overlap and maintains immediate CTA access.",
+    "Photography is real, local and licensed; source identity and stock disclosure are accurate.",
+    "Colors/fonts/motion match actual UI/UX Pro Max output or documented minimal required exceptions."
+  ],
+  "library_path": "catalog/art-directions/dribbble-26703773-barber-elite.json",
+  "library_sha256": "d9c776a8018fb10e9684072150adff0da8716f4eb4015c2a46bcd6ba6caf3a8d",
+  "origin": "created",
+  "project_adaptations": [
+    "Catalogue barbearia/v2, Agenda sem atrito, matches the split direct-action hero. Add the observed experience/story treatment to the process section. Omit unverified pricing and employee identities."
+  ]
+}

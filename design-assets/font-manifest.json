@@ -1,0 +1,18 @@
+[
+  {
+    "family": "Outfit",
+    "local_path": "sites/bigotte-cuenca/apps/web/public/fonts/outfit-latin.woff2",
+    "source_url": "https://fonts.gstatic.com/s/outfit/v15/QGYvz_MVcBeNP4NJtEtq.woff2",
+    "license": "SIL Open Font License 1.1",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/outfit/OFL.txt",
+    "sha256": "6c18d579fd87c3776be068b762cbc83fde3acb543d49eabd3ade842eb987e887"
+  },
+  {
+    "family": "Work Sans",
+    "local_path": "sites/bigotte-cuenca/apps/web/public/fonts/work-sans-latin.woff2",
+    "source_url": "https://fonts.gstatic.com/s/worksans/v24/QGYsz_wNahGAdqQ43Rh_fKDp.woff2",
+    "license": "SIL Open Font License 1.1",
+    "license_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/worksans/OFL.txt",
+    "sha256": "1dd49afc07fb2231b2ff686cbf007725fb2742271bb1f28ebd98f22a0d817343"
+  }
+]

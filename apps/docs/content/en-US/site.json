@@ -1,0 +1,10 @@
+{
+  "title": "Bigotté — preview documentation",
+  "sections": [
+    { "title": "Scope and content", "body": "T0 static Next.js export. Spanish content comes from CMS JSON via a validated JSON adapter and ContentFactory. WhatsApp, telephone, Maps and social links are real outbound links. The website does not manage bookings or store submissions." },
+    { "title": "Design provenance", "body": "Segment catalogue barbearia/v2 (Agenda sem atrito), with the supplied Dribbble Barber Elite reference. The hero uses an illustrative portrait and source-backed Google proof. UI/UX Pro Max selected the exact amber/blue/cream palette, Outfit and Work Sans and Minimalism & Swiss Style. See design-assets for recipe/art snapshots, applied values and motion decisions." },
+    { "title": "Media and rights", "body": "Locally hosted Pexels photographs are illustrative and captioned. Portrait by Alexandre Saraiva Carniato, supporting photographs by Antoni Shkraba. The portrait background was removed with built-in imagegen; responsive WebP assets preserve alpha. Pexels License and font OFL evidence are recorded. Business-owned images without confirmed publication rights are not published." },
+    { "title": "Configuration and shift keys", "body": "CONFIG_PROVIDER=json|env; infra.config.provider=json; infra.cms.provider=json; infra.cms.json.locale=es-EC. Base path /bigotte-cuenca, site URL https://freela-mgmt.github.io. Unknown providers fail at build time. Web preview port 38510; docs preview port 38511. No backend adapters are needed." },
+    { "title": "Verification and release", "body": "Build/export, direct responsive and functional browser inspection, motion/reduced-motion review and mobile Lighthouse are required. Tests, lint, coverage and Storybook remain disabled. Initial publication is a public-source noindex GitHub Pages preview under freela-mgmt. No Firebase deployment is authorized by this preview." }
+  ]
+}

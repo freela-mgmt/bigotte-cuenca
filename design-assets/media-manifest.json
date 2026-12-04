@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "portrait-480",
+      "source_url": "https://www.pexels.com/photo/a-bearded-man-holding-a-scissors-5337960/",
+      "author": "alexandre saraiva carniato",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "rights_evidence": "research/bigotte-cuenca/sources/photo-rights.json and portrait-license.json; no implied endorsement; illustrative caption",
+      "source_ids": [
+        "licensed-stock"
+      ],
+      "local_path": "sites/bigotte-cuenca/apps/web/public/media/portrait-480.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Licensed illustrative photograph; not Bigotté team/premises/work.",
+      "width": 480,
+      "height": 720,
+      "sha256": "45a11203bcb8f86f178e0973031d7283a102b12b0ec4766a8ca39d2c9b5d7de5",
+      "bytes": 46672,
+      "processing": "Built-in imagegen background extraction, preserving alpha, then responsive WebP encoding."
+    },
+    {
+      "id": "portrait-800",
+      "source_url": "https://www.pexels.com/photo/a-bearded-man-holding-a-scissors-5337960/",
+      "author": "alexandre saraiva carniato",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "rights_evidence": "research/bigotte-cuenca/sources/photo-rights.json and portrait-license.json; no implied endorsement; illustrative caption",
+      "source_ids": [
+        "licensed-stock"
+      ],
+      "local_path": "sites/bigotte-cuenca/apps/web/public/media/portrait-800.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Licensed illustrative photograph; not Bigotté team/premises/work.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "43cb5750f3d0c44faa32e8e4ffd100071b1e727b9b24ad55ca50ddf931d86e98",
+      "bytes": 108794,
+      "processing": "Built-in imagegen background extraction, preserving alpha, then responsive WebP encoding."
+    },
+    {
+      "id": "portrait-1200",
+      "source_url": "https://www.pexels.com/photo/a-bearded-man-holding-a-scissors-5337960/",
+      "author": "alexandre saraiva carniato",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "rights_evidence": "research/bigotte-cuenca/sources/photo-rights.json and portrait-license.json; no implied endorsement; illustrative caption",
+      "source_ids": [
+        "licensed-stock"
+      ],
+      "local_path": "sites/bigotte-cuenca/apps/web/public/media/portrait-1200.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Licensed illustrative photograph; not Bigotté team/premises/work.",
+      "width": 1024,
+      "height": 1536,
+      "sha256": "606793dd688248059070c0c52485e49d674b975b66b96f1861845843c686df4f",
+      "bytes": 152434,
+      "processing": "Built-in imagegen background extraction, preserving alpha, then responsive WebP encoding."
+    },
+    {
+      "id": "grooming-480",
+      "source_url": "https://www.pexels.com/photo/portrait-of-man-at-hairdresser-4625621/",
+      "author": "Antoni Shkraba",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "rights_evidence": "research/bigotte-cuenca/sources/photo-rights.json and portrait-license.json; no implied endorsement; illustrative caption",
+      "source_ids": [
+        "licensed-stock"
+      ],
+      "local_path": "sites/bigotte-cuenca/apps/web/public/media/grooming-480.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Licensed illustrative photograph; not Bigotté team/premises/work.",
+      "width": 480,
+      "height": 720,
+      "sha256": "ba0c36fee91bedd9f3cd8d5848c86ecad478ba4399240e163fee5d694a1b9a4a",
+      "bytes": 52058,
+      "processing": "Responsive WebP encoding only."
+    },
+    {
+      "id": "grooming-800",
+      "source_url": "https://www.pexels.com/photo/portrait-of-man-at-hairdresser-4625621/",
+      "author": "Antoni Shkraba",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "rights_evidence": "research/bigotte-cuenca/sources/photo-rights.json and portrait-license.json; no implied endorsement; illustrative caption",
+      "source_ids": [
+        "licensed-stock"
+      ],
+      "local_path": "sites/bigotte-cuenca/apps/web/public/media/grooming-800.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Licensed illustrative photograph; not Bigotté team/premises/work.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "c5bddce157dadfac9671ebdc3a729ac6bc55d61ef50aa1610f282426aeedd3c0",
+      "bytes": 131772,
+      "processing": "Responsive WebP encoding only."
+    },
+    {
+      "id": "grooming-1200",
+      "source_url": "https://www.pexels.com/photo/portrait-of-man-at-hairdresser-4625621/",
+      "author": "Antoni Shkraba",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "rights_evidence": "research/bigotte-cuenca/sources/photo-rights.json and portrait-license.json; no implied endorsement; illustrative caption",
+      "source_ids": [
+        "licensed-stock"
+      ],
+      "local_path": "sites/bigotte-cuenca/apps/web/public/media/grooming-1200.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Licensed illustrative photograph; not Bigotté team/premises/work.",
+      "width": 1200,
+      "height": 1800,
+      "sha256": "c08e841ecb3c692e321c9b1f51afe4f4823b13ee5f3f2401ae66828d6781765e",
+      "bytes": 315516,
+      "processing": "Responsive WebP encoding only."
+    },
+    {
+      "id": "haircut-480",
+      "source_url": "https://www.pexels.com/photo/man-getting-a-haircut-4625626/",
+      "author": "Antoni Shkraba",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "rights_evidence": "research/bigotte-cuenca/sources/photo-rights.json and portrait-license.json; no implied endorsement; illustrative caption",
+      "source_ids": [
+        "licensed-stock"
+      ],
+      "local_path": "sites/bigotte-cuenca/apps/web/public/media/haircut-480.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Licensed illustrative photograph; not Bigotté team/premises/work.",
+      "width": 480,
+      "height": 720,
+      "sha256": "960b09cd21789b702be2e0a980f6f9e0d2b5eec2cbf0ce8984fd145d2ee957c7",
+      "bytes": 63398,
+      "processing": "Responsive WebP encoding only."
+    },
+    {
+      "id": "haircut-800",
+      "source_url": "https://www.pexels.com/photo/man-getting-a-haircut-4625626/",
+      "author": "Antoni Shkraba",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "rights_evidence": "research/bigotte-cuenca/sources/photo-rights.json and portrait-license.json; no implied endorsement; illustrative caption",
+      "source_ids": [
+        "licensed-stock"
+      ],
+      "local_path": "sites/bigotte-cuenca/apps/web/public/media/haircut-800.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Licensed illustrative photograph; not Bigotté team/premises/work.",
+      "width": 800,
+      "height": 1200,
+      "sha256": "2b810f4f15393f7276081fb3218ab64fa017b4b020851dc95c070eee08930d95",
+      "bytes": 163502,
+      "processing": "Responsive WebP encoding only."
+    },
+    {
+      "id": "haircut-1200",
+      "source_url": "https://www.pexels.com/photo/man-getting-a-haircut-4625626/",
+      "author": "Antoni Shkraba",
+      "license": "Pexels License",
+      "license_url": "https://www.pexels.com/license/",
+      "rights_status": "known-permitted",
+      "rights_evidence": "research/bigotte-cuenca/sources/photo-rights.json and portrait-license.json; no implied endorsement; illustrative caption",
+      "source_ids": [
+        "licensed-stock"
+      ],
+      "local_path": "sites/bigotte-cuenca/apps/web/public/media/haircut-1200.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Licensed illustrative photograph; not Bigotté team/premises/work.",
+      "width": 1200,
+      "height": 1800,
+      "sha256": "3645f1e2fe22711c23fb9af22a233f5d702e53354f9ba745dbeb647faec43315",
+      "bytes": 355104,
+      "processing": "Responsive WebP encoding only."
+    }
+  ],
+  "imagegen": {
+    "mode": "built-in edit",
+    "target": "Pexels 5337960 photograph",
+    "use_case": "background-extraction",
+    "prompt": "Remove only gray curtain background, preserve the exact photographic person, face, beard, pose, hands and scissors; transparent alpha; no stylistic changes.",
+    "output_workspace_path": "research/bigotte-cuenca/assets/photos/portrait-cutout.png"
+  }
+}

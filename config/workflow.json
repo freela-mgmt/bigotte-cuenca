@@ -1,0 +1,24 @@
+{
+  "scope": [
+    "T0"
+  ],
+  "creationMode": "segment-catalog",
+  "segment": "barbearia",
+  "version": "v2",
+  "artDirectionId": "dribbble-26703773-barber-elite",
+  "tooling": {
+    "storybook": false
+  },
+  "quality": {
+    "tests": false,
+    "lint": false,
+    "coverage": false,
+    "lighthouse": true
+  },
+  "deployment": {
+    "stage": "preview",
+    "owner": "freela-mgmt",
+    "repository": "bigotte-cuenca",
+    "indexing": false
+  }
+}
